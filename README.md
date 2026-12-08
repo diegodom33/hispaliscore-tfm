@@ -2,7 +2,7 @@
 
 Código del Entregable 3 del Trabajo de Fin de Máster *HispaliScore: los datos que el anuncio no te cuenta antes de comprar una vivienda en la provincia de Sevilla* (Máster en Big Data, Gestión y Analítica Avanzada de Datos, e IA · Instituto de Estudios Cajasol, curso 2026/2027).
 
-El repositorio contiene los scripts SQL que crean la base de datos en Oracle (Autonomous Database) y los programas de Python que cargan en ella los datos. **No incluye los datos**: los anuncios de Fotocasa y las series de idealista no pueden redistribuirse, y el resto procede de fuentes públicas citadas en la memoria del trabajo.
+El repositorio contiene los scripts SQL que crean la base de datos en Oracle (Autonomous Database) y los programas de Python que cargan en ella los datos.
 
 ## Contenido
 
