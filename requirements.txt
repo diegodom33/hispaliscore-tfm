@@ -1,0 +1,12 @@
+# Librerías de Python necesarias para la carga de datos
+# Instalación: pip install -r requirements.txt
+
+pandas
+numpy
+xlrd
+geopandas
+shapely
+pyproj
+pyogrio
+oracledb
+python-dotenv
